@@ -1,0 +1,30 @@
+{
+  "name": "bio-ai-server",
+  "version": "1.0.0",
+  "description": "سيرفر أحيائي 🧬 - مدرس ذكي متخصص بالمنهج العراقي",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "biology",
+    "education",
+    "ai",
+    "gemini",
+    "iraq",
+    "education-platform"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.4.0",
+    "cors": "^2.8.5",
+    "@google/generative-ai": "^0.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
